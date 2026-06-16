@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.idea/
+.vscode/
+*.tmp
+# generated artifacts during demos/tests
+/tmp_output/
+examples/output/
+tests/_artifacts/
